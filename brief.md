@@ -1,0 +1,3 @@
+# Research Brief: Benefits of Unit Testing
+
+Unit testing checks individual components and functions of software in isolation. By verifying these small pieces of code independently, it helps developers detect bugs early. Additionally, unit tests make code much easier to maintain over time. Automated unit tests further support safe code changes by acting as a reliable safety net. Ultimately, this practice streamlines development and improves overall software quality.
